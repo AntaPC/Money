@@ -1,0 +1,56 @@
+h1 {
+    color: red;
+}
+
+
+
+body{
+    background-color:rgb(238, 250, 246);
+}
+
+.total{
+    color:brown;
+    
+}
+
+td{
+    padding-left: 10px;
+    padding-right: 10px;
+}    
+
+.t1{
+    position: relative;
+    display: inline-block;
+    border: 1px solid #757575;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 20px;
+}
+
+.t1Caption{
+    position: absolute;
+    top: -10px;
+    left: 20px;
+    padding-left: 5px;
+    padding-right: 5px;
+    background: rgb(238, 250, 246);
+}
+
+.t2{
+    position: relative;
+    display: inline-block;
+    border: 1px solid #757575;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 20px;
+}
+
+.t2Caption{
+    position: absolute;
+    top: -10px;
+    left: 20px;
+    padding-left: 5px;
+    padding-right: 5px;
+    background: rgb(238, 250, 246);
+}
+
